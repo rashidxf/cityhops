@@ -1,0 +1,31 @@
+export const colors = {
+  bg: '#09090b',
+  surface: '#18181f',
+  card: '#1e1e28',
+  border: 'rgba(255,255,255,0.07)',
+  borderStrong: 'rgba(255,255,255,0.12)',
+  brand: '#ff6b35',
+  brandLight: '#f7b733',
+  brandMuted: 'rgba(255,107,53,0.12)',
+  brandBorder: 'rgba(255,107,53,0.25)',
+  text: '#f4f4f8',
+  textMuted: '#8b8ba8',
+  textFaint: '#4a4a6a',
+  success: '#10b981',
+  successMuted: 'rgba(16,185,129,0.12)',
+  violet: '#8b5cf6',
+  violetMuted: 'rgba(139,92,246,0.12)',
+  amber: '#f59e0b',
+};
+
+export const stopColors: Record<string, [string, string]> = {
+  landmark: ['#f59e0b', '#f97316'],
+  food: ['#f43f5e', '#ec4899'],
+  hidden_gem: ['#8b5cf6', '#7c3aed'],
+  museum: ['#3b82f6', '#6366f1'],
+  park: ['#10b981', '#22c55e'],
+  cafe: ['#d97706', '#f59e0b'],
+  viewpoint: ['#0ea5e9', '#3b82f6'],
+  market: ['#f97316', '#ef4444'],
+  bar: ['#7c3aed', '#8b5cf6'],
+};
